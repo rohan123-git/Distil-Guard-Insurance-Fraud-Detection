@@ -16,12 +16,10 @@ This project proposes an end-to-end machine learning pipeline that:
 2. Trains a **class-weighted XGBoost teacher model**.
 3. Uses **Knowledge Distillation** to train a lightweight neural network.
 4. Generates fraud probabilities.
-5. Automatically routes claims based on fraud probability.
 
 The project is specifically designed to study the effectiveness and limitations of knowledge distillation for highly imbalanced insurance fraud data.
 
 ---
-
 ## 🏗️ System Architecture
 
 ```text
